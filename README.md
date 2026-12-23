@@ -8,9 +8,7 @@ Pictures a transit app downloads each time it starts. Each has a fixed address:
 |---|---|
 | `path.png` | PATH symbol. The app recolors it for line bullets, so keep the background clear |
 | `mta.png` | MTA logo |
-| `nj-transit.png` | NJ Transit stripes |
-| `nj-transit-letters.png` | NJ Transit's joined "NJ", for the sides of trains and buses |
-| `nj-transit-name.png`, `nj-transit-name-dark.png` | NJ Transit wordmark, for light and dark backgrounds |
+| `nj-transit.png` | Our own plain mark for NJ Transit's services. It isn't the agency's logo, whose use it doesn't allow |
 | `lirr.png`, `lirr-dark.png` | Long Island Rail Road wordmark |
 | `metro-north.png`, `metro-north-dark.png` | Metro-North Railroad wordmark |
 
@@ -18,4 +16,4 @@ Pictures a transit app downloads each time it starts. Each has a fixed address:
 
 **To withdraw one:** delete the file. The app drops its copy at its next start and shows a plain symbol or the name instead.
 
-The logos are trademarks of their owners: the Port Authority of New York and New Jersey, the Metropolitan Transportation Authority and NJ Transit. They're here only to identify those services. The files were made from versions on Wikimedia Commons.
+The logos are trademarks of their owners: the Port Authority of New York and New Jersey and the Metropolitan Transportation Authority. They're here only to identify those services. Except for `nj-transit.png`, which was drawn for the app, the files were made from versions on Wikimedia Commons.
